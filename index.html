@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Voice Notes App</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+
+    <body>
+
+        <div class="container">
+            <h1>🎙️ Voice Notes</h1>
+            <p>Click the mic and start speaking...</p>
+
+            <div class="input-box">
+                <textarea id="text-area" placeholder="Your speech will appear here..."></textarea>
+
+                <button id="mic-btn" class="mic-btn">
+                    <i class="fas fa-microphone"></i>
+                </button>
+            </div>
+
+            <div class="controls">
+                <button id="save-btn" class="btn save">Save Note</button>
+                <button id="clear-btn" class="btn clear">Clear Text</button>
+            </div>
+
+            <div class="saved-notes-section">
+                <h3>Saved History</h3>
+                <ul id="notes-list">
+                </ul>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
